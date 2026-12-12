@@ -1,0 +1,14 @@
+{
+	"geode": "5.3.0",
+	"gd": {
+		"android": "2.2081"
+	},
+	"id": "miniwemmbu.autodeco",
+	"name": "AutoDeco",
+	"version": "v1.0.0",
+	"developer": "MiniWemmbu",
+	"description": "Custom auto-decoration mod for Geometry Dash",
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.1"
+	}
+}
